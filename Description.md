@@ -1,0 +1,1 @@
+Instanced Plugin is an Unreal Engine 4 plugin, created to place meshes using instancing.
