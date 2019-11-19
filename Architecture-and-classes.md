@@ -1,17 +1,35 @@
-Basic procedure looks like:
+# Actors
 
-	RunProcedure(int32 NumIterations, TArray<FTransform>& Transforms)
-	{
-		TArray<FTransform> ResultTransforms;
+# Components
 
-		for (int32 Index = 0; Index < NumIterations; Index++)
-			for (FTransform Transf : Transforms)
-			{
-				FTransform ProcTransf;
-				FTransform NewTransf = Transf * ProcTransf;
-				ResultTransforms.Add(NewTransf);
-			}
+## Transforms operations
 
-		Transforms = ResultTransforms;
-	}
+### UIPProcedureTransformBase
 
+Base abstract class for procedures with transforms operations.
+**OperationTransforms** - array of structures with instances ids and transforms to operate with.
+**CopyTransforms** - editor callable function to copy existing instances transforms to OperationTransforms, with replacing all it's existing data.
+
+### UIPProcedureTransformAdd
+
+Adds operation transforms to existing instances transforms.
+If OperationTransforms contains item with InstanceId = -1, it will be added to all existing instances transforms.
+**bPerInstanceIncremental** - will use instance id to multiply additional transform, so it will be increased per instance.
+
+### UIPProcedureTransformMultiply
+
+Multiplies existing instances transforms with operation transforms.
+If OperationTransforms contains item with InstanceId = -1, all existing instances transforms will be multiplied on it.
+
+### UIPProcedureTransformReplace
+
+Replaces existing instances transforms with operation transforms.
+If OperationTransforms contains item with InstanceId = -1, all existing instances transforms will be replaced with it.
+
+### UIPProcedureTransformAppend
+
+Appends new transforms from OperationTransforms to existing instances transforms. New instances ids in OperationTransforms are set automatically.
+
+### UIPProcedureTransformRemove
+
+Removes transform from existing instances transforms by instance ids specified in OperationTransforms.
