@@ -1,5 +1,24 @@
 # Actors
 
+## Base actors classes
+
+### AIPBaseGeneratedActor
+
+Base abstract class for something that can be generated. Contains simple scene component as root and **RunGeneration** function.
+
+### AIPBaseInstancedActor
+
+Base abstract class for actor that contains instanced static mesh components and procedure components, and will generate instances.
+
+### AIPInstancedActor
+
+Base blueprintable class for actor that contains **UInstancedStaticMeshComponent** 
+or **UHierarchicalInstancedStaticMeshComponent** and **UIPProcedureComponent**, and will generate instances.
+
+### AIPInstancedHISMActor
+
+The same as **AIPInstancedActor**, but already contains one **UHierarchicalInstancedStaticMeshComponent**.
+
 # Components
 
 ## Transforms operations
