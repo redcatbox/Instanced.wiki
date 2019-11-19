@@ -1,1 +1,1 @@
-Welcome to the Instanced wiki!
+Instanced is a Unreal Engine 4 plugin that allows you to use static meshes instancing in your projects.
