@@ -13,23 +13,23 @@ Base abstract class for procedures with transforms operations.
 ### UIPProcedureTransformAdd
 
 Adds operation transforms to existing instances transforms.
-If OperationTransforms contains item with InstanceId = -1, it will be added to all existing instances transforms.
+If **OperationTransforms** contains item with **InstanceId** = -1, it will be added to all existing instances transforms.
 **bPerInstanceIncremental** - will use instance id to multiply additional transform, so it will be increased per instance.
 
 ### UIPProcedureTransformMultiply
 
 Multiplies existing instances transforms with operation transforms.
-If OperationTransforms contains item with InstanceId = -1, all existing instances transforms will be multiplied on it.
+If **OperationTransforms** contains item with **InstanceId** = -1, all existing instances transforms will be multiplied on it.
 
 ### UIPProcedureTransformReplace
 
 Replaces existing instances transforms with operation transforms.
-If OperationTransforms contains item with InstanceId = -1, all existing instances transforms will be replaced with it.
+If **OperationTransforms** contains item with **InstanceId** = -1, all existing instances transforms will be replaced with it.
 
 ### UIPProcedureTransformAppend
 
-Appends new transforms from OperationTransforms to existing instances transforms. New instances ids in OperationTransforms are set automatically.
+Appends new transforms from **OperationTransforms** to existing instances transforms. In **OperationTransforms** parameters **InstanceId** are not editable and set automatically.
 
 ### UIPProcedureTransformRemove
 
-Removes transform from existing instances transforms by instance ids specified in OperationTransforms.
+Removes transform from existing instances transforms by **InstanceId** parameter specified in **OperationTransforms** (**NewTransform** parameter is ignored).
