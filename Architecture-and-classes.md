@@ -13,7 +13,7 @@ Base abstract class for actor that contains instanced static mesh components and
 ### AIPInstancedActor
 
 Base blueprintable class for actor that contains **UInstancedStaticMeshComponent** 
-or **UHierarchicalInstancedStaticMeshComponent** and **UIPProcedureComponent**, and will generate instances.
+or **UHierarchicalInstancedStaticMeshComponent** and procedures inherited from **UIPProcedureComponent**, and will generate instances.
 
 ### AIPInstancedHISMActor
 
