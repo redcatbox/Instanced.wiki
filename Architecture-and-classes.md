@@ -19,6 +19,12 @@ or **UHierarchicalInstancedStaticMeshComponent** and procedures inherited from *
 
 The same as **AIPInstancedActor**, but already contains one **UHierarchicalInstancedStaticMeshComponent**.
 
+# Actors
+
+### AIPConvertibleActor
+
+Actor that can be used to convert static meshes to instances or vice-versa. Read detailed description in 
+
 # Components
 
 ## Transforms operations
