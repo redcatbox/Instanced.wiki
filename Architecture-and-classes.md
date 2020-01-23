@@ -23,7 +23,7 @@ The same as **AIPInstancedActor**, but already contains one **UHierarchicalInsta
 
 ### AIPConvertibleActor
 
-Actor that can be used to convert static meshes to instances or vice-versa. Read detailed description in 
+Actor that can be used to convert static meshes to instances or vice-versa. Read detailed description in [Convertible actor usage](https://github.com/redcatbox/Instanced/wiki/Convertible-actor-usage)
 
 # Components
 
