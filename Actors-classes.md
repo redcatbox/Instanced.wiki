@@ -12,7 +12,7 @@ Base _abstract_ class for actor that contains instanced static mesh components a
 
 Base **blueprintable** class for actor that contains UInstancedStaticMeshComponent or UHierarchicalInstancedStaticMeshComponent and operations inherited from UIPOperationComponent.
 
-![InstancedActorDetails1.png](https://github.com/redcatbox/Instanced/blob/pictures/InstancedActorDetails1.png)
+![InstancedActorDetails1.jpg](https://github.com/redcatbox/Instanced/blob/pictures/InstancedActorDetails1.jpg)
 
 Should be used in any case when you want to create your own generated actor in separate blueprint or in level.
 Basically you can place it in level, add any instanced mesh component to it, add some operation components to instanced mesh component, press RunGeneration button and it will generate something for you.
