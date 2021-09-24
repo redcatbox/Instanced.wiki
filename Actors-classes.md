@@ -24,37 +24,60 @@ The same as AIPInstancedActor, but already contains one UHierarchicalInstancedSt
 ## Predefined actors
 
 **AIPTransformsArrayActor**. Actor that contains array of transforms and generates instances from it.
+
 ![TransfArrayActor1.jpg](https://github.com/redcatbox/Instanced/blob/pictures/TransfArrayActor1.jpg)
 
+
 **AIPArc3DActor**. Generates instances in arc shape by 3 points.
+
 ![ArcActor1.jpg](https://github.com/redcatbox/Instanced/blob/pictures/ArcActor1.jpg)
 
+
 **AIPCircle3DActor**. Generates instances in circle shape.
+
 ![CircleActor1.jpg](https://github.com/redcatbox/Instanced/blob/pictures/CircleActor1.jpg)
 
+
 **AIPGrid3DActor**. Generates instances in grid.
+
 ![GridActor1.jpg](https://github.com/redcatbox/Instanced/blob/pictures/GridActor1.jpg)
 
+
 **AIPGrid3DHexagonalActor**. Generates instances in hexagonal grid.
+
 ![HexGridActor1.jpg](https://github.com/redcatbox/Instanced/blob/pictures/HexGridActor1.jpg)
 
+
 **AIPRectangle3DActor**. Generates instances in rectangle shape.
+
 ![RectangleActor1.jpg](https://github.com/redcatbox/Instanced/blob/pictures/RectangleActor1.jpg)
 
+
 **AIPSpiralActor**. Generates instances in spiral shape.
+
 ![SpiralActor1.jpg](https://github.com/redcatbox/Instanced/blob/pictures/SpiralActor1.jpg)
 
+
 **AIPRandomBoxAlignedActor**. Generates instances randomly in specified box shape.
+
 ![RandBoxActor1.jpg](https://github.com/redcatbox/Instanced/blob/pictures/RandBoxActor1.jpg)
 
+
 **AIPRandomSphereAlignedActor**. Generates instances randomly in specified sphere shape.
+
 ![RandSphereActor1.jpg](https://github.com/redcatbox/Instanced/blob/pictures/RandSphereActor1.jpg)
 
+
 **AIPSplinePlacementActor**. Generates instances along spline.
+
 ![SplinePlaceActor1.jpg](https://github.com/redcatbox/Instanced/blob/pictures/SplinePlaceActor1.jpg)
 
+
 **AIPSplineMeshActor**. Actor that generates spline meshes along specified spline.
+
 ![SplineMeshActor1.jpg](https://github.com/redcatbox/Instanced/blob/pictures/SplineMeshActor1.jpg)
 
+
 **AIPSplineMeshGradientActor**. The same as AIPSplineMeshActor, but can generate gradient values along spline.
+
 ![SplineMeshGradActor1.jpg](https://github.com/redcatbox/Instanced/blob/pictures/SplineMeshGradActor1.jpg)
