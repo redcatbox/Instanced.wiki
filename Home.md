@@ -1,9 +1,7 @@
  # Description
 
-Instanced is a Unreal Engine 4 plugin created to improve static meshes instancing process for level designers.
+Instanced is a Unreal Engine 5 plugin created to improve static meshes instancing process for level designers.
 With it you can convert static meshes to instances, and generate instances by predefined algorithms.
-
-[Packaged plugin and example content](https://drive.google.com/drive/folders/1EMj0KAFauXIi0gSoyYMbRYyUrMmFBdsV)
 
 ## Type
 
@@ -11,7 +9,6 @@ With it you can convert static meshes to instances, and generate instances by pr
 
 ## Supported platforms
 
-- Win32
 - Win64
 - Android
 
